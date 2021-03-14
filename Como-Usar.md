@@ -25,7 +25,3 @@
 - Para realizar a exclusão do livro correspondente a tag lida - Clique em - 'Remover'. (OBS: Essa opção irá aparecer somente se o livro estiver Cadastrado  no banco de dados).
 
 ![Solicitar leitura de tag](https://github.com/Psherman42000/Imagens/blob/main/Imagens/remove.PNG)
-
-- Para realizar a devolução do livro correspondente a tag lida - Clique em - 'Devolver'. (OBS: Essa opção irá aparecer somente se o livro estiver Cadastrado  no banco de dados).
-
-![Solicitar leitura de tag](https://github.com/Psherman42000/Imagens/blob/main/Imagens/devolve.PNG)
