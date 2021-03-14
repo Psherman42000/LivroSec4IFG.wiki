@@ -4,5 +4,5 @@ Para poder executar a página Web, primeiro é necessário executar o XAMPP Cont
 
 2) Acesse localmente a página Web pelo link 'http://localhost/LivroSec4IFG/index.php'.
 
-Obs: Lembrando que apesar do página funcionar localmente não necessitando de acesso a internet, o banco de dados está armazenado na nuvem, necessitando que tanto computador quanto o Arduino estejam conectados à internet.
+Obs: Apesar do página funcionar localmente, o banco de dados está armazenado na nuvem, o que necessita conexão à Internet do PC e do Arduino.
 
