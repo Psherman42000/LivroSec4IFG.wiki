@@ -1,5 +1,7 @@
 - Para solicitar uma leitura de tag ao arduino - Clique em - 'Listar Tags Lidas' -> 'Solicitar leitura de tag'.
 
+![Solicitar leitura de tag](C:\Users\lindo\Desktop\imagens TCC\solicita)
+
 - Para visualizar as tags lidas pelo arduino - Clique em - 'Listar Tags Lidas'.
 
 - Para realizar o aluguel do livro correspondente a tag lida - Clique em - 'Alugar'. (OBS: Essa opção irá aparecer somente se o livro não estiver alugado).
