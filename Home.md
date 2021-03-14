@@ -1,8 +1,8 @@
-Bem vindo a wiki do LivroSec4IFG!
+#Bem-vindo(a) a Wiki do LivroSec4IFG!
 
-Veja como instalar [Aqui](https://github.com/Psherman42000/LivroSec4IFG/wiki/Instala%C3%A7%C3%A3o).
+- Como instalar [Aqui](https://github.com/Psherman42000/LivroSec4IFG/wiki/Instala%C3%A7%C3%A3o).
 
-Veja iniciar o sistema Web [Aqui](https://github.com/Psherman42000/LivroSec4IFG/wiki/Inicializa%C3%A7%C3%A3o).
+- Iniciar o sistema Web [Aqui](https://github.com/Psherman42000/LivroSec4IFG/wiki/Inicializa%C3%A7%C3%A3o).
 
-Veja usar o sistema Web [Aqui](https://github.com/Psherman42000/LivroSec4IFG/wiki/Como-Usar).
+- Como usar o sistema Web [Aqui](https://github.com/Psherman42000/LivroSec4IFG/wiki/Como-Usar).
 
