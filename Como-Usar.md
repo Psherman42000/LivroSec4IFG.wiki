@@ -1,6 +1,6 @@
 - Para solicitar uma leitura de tag ao arduino - Clique em - 'Listar Tags Lidas' -> 'Solicitar leitura de tag'.
 
-![Solicitar leitura de tag](C:\Users\lindo\Desktop\imagens TCC\solicita)
+![Solicitar leitura de tag](https://github.com/Psherman42000/Imagens/blob/main/Imagens/solicita.PNG)
 
 - Para visualizar as tags lidas pelo arduino - Clique em - 'Listar Tags Lidas'.
 
