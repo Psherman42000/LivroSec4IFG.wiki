@@ -1,4 +1,4 @@
-#Bem-vindo(a) a Wiki do LivroSec4IFG!
+# Bem-vindo(a) a Wiki do LivroSec4IFG!
 
 - Como instalar [Aqui](https://github.com/Psherman42000/LivroSec4IFG/wiki/Instala%C3%A7%C3%A3o).
 
